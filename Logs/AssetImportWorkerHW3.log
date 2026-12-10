@@ -1,0 +1,409 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/staging' branch; Version is '6000.6.7f1 (b22767f04f04) revision 11675495'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-acer" at "2026-11-29T02:45:54.7750205Z"
+OS: 'Windows 11  (10.0.26300) CoreSingleLanguage' Language: 'en' Physical Memory: 15676 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-11-29T02:45:54Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 11096, path: "C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              5bd3a8a3c7e2402195686264647a1d97
+  Correlation Id:          96dc3c5c2827c8817dd3339a11837f1a
+  External correlation Id: 6221138783333501375
+  Machine Id:              IrkIIBJgfAcnW3+7IGCxU142Id4=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-acer" (connect: 0.00s, validation: 0.00s, handshake: 0.06s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-acer-notifications" at "2026-11-29T02:45:54.8393031Z"
+[Licensing::Module] Licensing Background thread has ended after 0.06s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.7f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW3
+-projectPath
+C:/Users/acer/ForestSurvivor
+-logFile
+Logs/AssetImportWorkerHW3.log
+-srvPort
+64100
+-parentPid
+38568
+-analyticsCloudUserId
+18968167660182
+-analyticsCloudProjectId
+0f556890-251c-48c2-ad9b-51cdc9e3f1ed
+-analyticsLocalProjectId
+6e6d40bb94ee77f468c5e8cee24bef6a
+-editorAnalyticsEnabled
+1
+-cbmEditorLicense
+5df91c357f95e05f714489a4d706181c34e2c892
+-cbmMachineId
+IrkIIBJgfAcnW3+7IGCxU142Id4=
+-licensingIpc
+LicenseClient-acer
+-noDiagnosticSwitchPersistentStore
+-job-worker-count
+5
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-d3d12
+-name
+AssetImport
+Successfully changed project path to: C:/Users/acer/ForestSurvivor
+C:/Users/acer/ForestSurvivor
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [10288]  Target information:
+
+Player connection [10288]  * "[IP] 10.193.148.63 [Port] 0 [Flags] 2 [Guid] 1062464806 [EditorId] 1062464806 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-BVHSNDG) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [10288] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [10288] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 5
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: 4777c59aa0630817378ac90618c71668
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: true
+  - Service working directory: Library/DataStore/
+Refreshing native plugins compatible for Editor in 17.81 ms, found 5 plugins.
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.7f1 (b22767f04f04)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/acer/ForestSurvivor/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 3050 6GB Laptop GPU (ID=0x25ac)
+    Vendor:          NVIDIA
+    VRAM:            6001 MB
+    App VRAM Budget: 5233 MB
+    Driver:          32.0.16.1091
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56488
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.004222 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.794 seconds
+Domain Reload Profiling: 1683ms
+	BeginReloadAssembly (223ms)
+	RebuildCommonClasses (6ms)
+	RebuildNativeTypeToScriptingClass (21ms)
+	initialDomainReloadingComplete (116ms)
+	LoadAllAssembliesAndSetupDomain (521ms)
+		LoadAssemblies (219ms)
+		TypeCache.Refresh (351ms)
+			TypeCache.ScanAssembly (329ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (795ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (139ms)
+			ProcessInitializeOnLoadAttributes (136ms)
+			ProcessInitializeOnLoadMethodAttributes (395ms)
+Initializing Unity extensions:
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 18968167660182-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+Curl error 7: Failed to connect to cdp.cloud.unity3d.com port 443 after 2252 ms: Could not connect to server
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 4.07 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Refreshing native plugins compatible for Editor in 2.87 ms, found 5 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.152 seconds
+Domain Reload Profiling: 2866ms
+	BeginReloadAssembly (294ms)
+		DisableScriptedObjects (12ms)
+		CreateAndSetChildDomain (51ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (21ms)
+	initialDomainReloadingComplete (112ms)
+	LoadAllAssembliesAndSetupDomain (1275ms)
+		LoadAssemblies (652ms)
+		TypeCache.Refresh (278ms)
+			TypeCache.ScanAssembly (249ms)
+		AnalyzeDomain (146ms)
+			BuildScriptInfoCaches (128ms)
+			ResolveRequiredComponents (14ms)
+	FinalizeReload (1153ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (146ms)
+			ProcessInitializeOnLoadAttributes (410ms)
+			ProcessInitializeOnLoadMethodAttributes (287ms)
+			AfterProcessingInitializeOnLoad (11ms)
+		AwakeInstancesAfterBackupRestoration (9ms)
+AcceleratorClientConnectionCallback - disconnected - :0
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+Refreshing native plugins compatible for Editor in 3.37 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7605 unused Assets / (8.0 MB). Loaded Objects now: 8599.
+Memory consumption went from 372.2 MB to 364.2 MB.
+Total: 11.822400 ms (FindLiveObjects: 1.379800 ms CreateObjectMapping: 0.826000 ms MarkObjects: 7.296800 ms  DeleteObjects: 2.063300 ms)
+
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.90 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (3.0 MB). Loaded Objects now: 8599.
+Memory consumption went from 364.2 MB to 361.2 MB.
+Total: 8.119700 ms (FindLiveObjects: 0.792500 ms CreateObjectMapping: 0.232200 ms MarkObjects: 6.324900 ms  DeleteObjects: 0.574700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+Curl error 7: Failed to connect to cdp.cloud.unity3d.com port 443 after 4497 ms: Could not connect to server
+Curl error 7: Failed to connect to config.uca.cloud.unity3d.com port 443 after 2098 ms: Could not connect to server
+Curl error 7: Failed to connect to config.uca.cloud.unity3d.com port 443 after 4145 ms: Could not connect to server
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:46:09.6721599Z
+  Time since last request: 6031.51622529999986 seconds.
+  importAddress: GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8 - Path: Assets/Prefabs/Weapons/Enemy_Shooter.prefab - Importer: PreviewImporter
+Importing 'GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8 - Path: Assets/Prefabs/Weapons/Enemy_Shooter.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8' -> (Import Result ID: 'b530a0b1da3e8c7413c704f621cb1e61') in 0.478 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2886c70d4f14778f9340e3f9089e85c6 DependenciesID=918ca1f34d81713eb98e977b8026f453 StaticDependenciesID=22268dd68590ddaa5caeb7012a0bb9eb 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 40
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:46:13.8483108Z
+  Time since last request: 3.6753251 seconds.
+  importAddress: GUID: 40cddb436d592204a8942f6abc587302 - Path: Assets/Prefabs/Weapons/Enemy_CircleShooter.prefab - Importer: PreviewImporter
+Importing 'GUID: 40cddb436d592204a8942f6abc587302 - Path: Assets/Prefabs/Weapons/Enemy_CircleShooter.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 40cddb436d592204a8942f6abc587302' -> (Import Result ID: 'b13ab0a13369deed84de583647bf221f') in 0.039 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ad71f0d143f0dede1aea8df19413fae5 DependenciesID=eee33705b74e432035483ea969317b19 StaticDependenciesID=979ba531264b03f1c875642e8686a0b4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 40
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:46:16.3333346Z
+  Time since last request: 2.4274139 seconds.
+  importAddress: GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8 - Path: Assets/Prefabs/Weapons/Enemy_Shooter.prefab - Importer: PreviewImporter
+Importing 'GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8 - Path: Assets/Prefabs/Weapons/Enemy_Shooter.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8' -> (Import Result ID: '5c9454c39785fd7c164c16450cf6ee10') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2886c70d4f14778f9340e3f9089e85c6 DependenciesID=6c54ddbe5ff30976cfa1e543d7e5816d StaticDependenciesID=22268dd68590ddaa5caeb7012a0bb9eb 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 36
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:46:23.7910038Z
+  Time since last request: 7.4243185 seconds.
+  importAddress: GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8 - Path: Assets/Prefabs/Weapons/Enemy_Shooter.prefab - Importer: PreviewImporter
+Importing 'GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8 - Path: Assets/Prefabs/Weapons/Enemy_Shooter.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8' -> (Import Result ID: '4721dea706d72b6e04fc00be0357cd26') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2886c70d4f14778f9340e3f9089e85c6 DependenciesID=bd2348f138498406312a284b8839be8e StaticDependenciesID=22268dd68590ddaa5caeb7012a0bb9eb 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 36
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:46:32.0333736Z
+  Time since last request: 8.2093762 seconds.
+  importAddress: GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8 - Path: Assets/Prefabs/Weapons/Enemy_Shooter.prefab - Importer: PreviewImporter
+Importing 'GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8 - Path: Assets/Prefabs/Weapons/Enemy_Shooter.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8' -> (Import Result ID: '7643c0ff40a788b58990eb67f03e942c') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2886c70d4f14778f9340e3f9089e85c6 DependenciesID=bf7415e8c8dee4f29b4cbbad109afde4 StaticDependenciesID=22268dd68590ddaa5caeb7012a0bb9eb 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 36
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:46:43.6974706Z
+  Time since last request: 11.630729 seconds.
+  importAddress: GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8 - Path: Assets/Prefabs/Weapons/Enemy_Shooter.prefab - Importer: PreviewImporter
+Importing 'GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8 - Path: Assets/Prefabs/Weapons/Enemy_Shooter.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8' -> (Import Result ID: 'ef9a9392025e1ad3d0b0b076d9b69cea') in 0.018 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2886c70d4f14778f9340e3f9089e85c6 DependenciesID=5ca85499aa9adb58ee410444200f96a1 StaticDependenciesID=22268dd68590ddaa5caeb7012a0bb9eb 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 38
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:46:47.8483288Z
+  Time since last request: 4.1166868 seconds.
+  importAddress: GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8 - Path: Assets/Prefabs/Weapons/Enemy_Shooter.prefab - Importer: PreviewImporter
+Importing 'GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8 - Path: Assets/Prefabs/Weapons/Enemy_Shooter.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8' -> (Import Result ID: 'fe35d7c1557dc178188e897408de78c9') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2886c70d4f14778f9340e3f9089e85c6 DependenciesID=e83f85e5cf467d0bc78cb2e61cafe1c6 StaticDependenciesID=22268dd68590ddaa5caeb7012a0bb9eb 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 36
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 3.44 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 26 unused Assets / (3.0 MB). Loaded Objects now: 8705.
+Memory consumption went from 374.9 MB to 371.9 MB.
+Total: 9.806300 ms (FindLiveObjects: 0.812100 ms CreateObjectMapping: 0.250100 ms MarkObjects: 7.919800 ms  DeleteObjects: 0.626300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 4.15 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (3.0 MB). Loaded Objects now: 8705.
+Memory consumption went from 377.0 MB to 373.9 MB.
+Total: 12.471600 ms (FindLiveObjects: 1.076100 ms CreateObjectMapping: 0.391200 ms MarkObjects: 9.957800 ms  DeleteObjects: 0.759000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:47:36.0690364Z
+  Time since last request: 48.1873545 seconds.
+  importAddress: GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: PreviewImporter
+Importing 'GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 70da956577b45a74281bb78f8f27c50a' -> (Import Result ID: 'd6c861ef1d96e05f9d75459b4a642011') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=589113ed3fb1005c7cf149975ca9d133 DependenciesID=85dfc3a95593be3a166c6d4c428098ed StaticDependenciesID=d44c8c081beed9b66d7a490cfe749209 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:47:36.1013415Z
+  Time since last request: 0.0014266 seconds.
+  importAddress: GUID: 40cddb436d592204a8942f6abc587302 - Path: Assets/Prefabs/Weapons/Enemy_CircleShooter.prefab - Importer: PreviewImporter
+Importing 'GUID: 40cddb436d592204a8942f6abc587302 - Path: Assets/Prefabs/Weapons/Enemy_CircleShooter.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 40cddb436d592204a8942f6abc587302' -> (Import Result ID: '16617cb01d4a8ed82d539f85f720b67a') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ad71f0d143f0dede1aea8df19413fae5 DependenciesID=638ac17f61083fc20e89a29fa0644285 StaticDependenciesID=979ba531264b03f1c875642e8686a0b4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 36
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:47:37.1319561Z
+  Time since last request: 0.9982865 seconds.
+  importAddress: GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8 - Path: Assets/Prefabs/Weapons/Enemy_Shooter.prefab - Importer: PreviewImporter
+Importing 'GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8 - Path: Assets/Prefabs/Weapons/Enemy_Shooter.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8' -> (Import Result ID: 'ed467eb639eae09e70b4be32d56b966b') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2886c70d4f14778f9340e3f9089e85c6 DependenciesID=64a7a09259f2e54225061c1e6bd40eb4 StaticDependenciesID=22268dd68590ddaa5caeb7012a0bb9eb 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 36
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:48:17.7046937Z
+  Time since last request: 40.5393262 seconds.
+  importAddress: GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8 - Path: Assets/Prefabs/Weapons/Enemy_Shooter.prefab - Importer: PreviewImporter
+Importing 'GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8 - Path: Assets/Prefabs/Weapons/Enemy_Shooter.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8' -> (Import Result ID: '84e34cae430ab0c91316de5895e9a40f') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2886c70d4f14778f9340e3f9089e85c6 DependenciesID=1f609245e22f374d1394fce2e24c5b0f StaticDependenciesID=22268dd68590ddaa5caeb7012a0bb9eb 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 36
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:48:20.2489131Z
+  Time since last request: 2.5118714 seconds.
+  importAddress: GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8 - Path: Assets/Prefabs/Weapons/Enemy_Shooter.prefab - Importer: PreviewImporter
+Importing 'GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8 - Path: Assets/Prefabs/Weapons/Enemy_Shooter.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8' -> (Import Result ID: 'a12997892950b959a81c00c1d0d1180b') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2886c70d4f14778f9340e3f9089e85c6 DependenciesID=d45643faa17e2e5dec676509967a3b20 StaticDependenciesID=22268dd68590ddaa5caeb7012a0bb9eb 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 38
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:48:37.1220391Z
+  Time since last request: 16.8445978 seconds.
+  importAddress: GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8 - Path: Assets/Prefabs/Weapons/Enemy_Shooter.prefab - Importer: PreviewImporter
+Importing 'GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8 - Path: Assets/Prefabs/Weapons/Enemy_Shooter.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8' -> (Import Result ID: '80140c5a84545596f5127b5299be3860') in 0.021 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2886c70d4f14778f9340e3f9089e85c6 DependenciesID=a44a8a3e45c32a07083bfa9ebb2c99e8 StaticDependenciesID=22268dd68590ddaa5caeb7012a0bb9eb 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 38
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 4.87 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (2.9 MB). Loaded Objects now: 8705.
+Memory consumption went from 374.9 MB to 372.0 MB.
+Total: 14.827600 ms (FindLiveObjects: 0.998200 ms CreateObjectMapping: 0.338800 ms MarkObjects: 12.263100 ms  DeleteObjects: 0.942700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 6.94 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (3.0 MB). Loaded Objects now: 8705.
+Memory consumption went from 377.0 MB to 374.0 MB.
+Total: 22.068200 ms (FindLiveObjects: 1.297800 ms CreateObjectMapping: 0.583700 ms MarkObjects: 18.016300 ms  DeleteObjects: 1.527900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+Editor requested this worker to shutdown with reason: Editor is closing down
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

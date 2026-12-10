@@ -1,0 +1,852 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/staging' branch; Version is '6000.6.7f1 (b22767f04f04) revision 11675495'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-acer" at "2026-11-29T01:44:28.7968648Z"
+OS: 'Windows 11  (10.0.26300) CoreSingleLanguage' Language: 'en' Physical Memory: 15676 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-11-29T01:44:28Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 11096, path: "C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.3+d7ffd15
+  Session Id:              6214821ff1c64e15b69d31b20b8ff8b2
+  Correlation Id:          96dc3c5c2827c8817dd3339a11837f1a
+  External correlation Id: 3473137582525787707
+  Machine Id:              IrkIIBJgfAcnW3+7IGCxU142Id4=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-acer" (connect: 0.00s, validation: 0.00s, handshake: 0.06s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-acer-notifications" at "2026-11-29T01:44:28.8554547Z"
+[Licensing::Module] Licensing Background thread has ended after 0.06s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.7f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW2
+-projectPath
+C:/Users/acer/ForestSurvivor
+-logFile
+Logs/AssetImportWorkerHW2.log
+-srvPort
+64100
+-parentPid
+38568
+-analyticsCloudUserId
+18968167660182
+-analyticsCloudProjectId
+0f556890-251c-48c2-ad9b-51cdc9e3f1ed
+-analyticsLocalProjectId
+6e6d40bb94ee77f468c5e8cee24bef6a
+-editorAnalyticsEnabled
+1
+-cbmEditorLicense
+5df91c357f95e05f714489a4d706181c34e2c892
+-cbmMachineId
+IrkIIBJgfAcnW3+7IGCxU142Id4=
+-licensingIpc
+LicenseClient-acer
+-noDiagnosticSwitchPersistentStore
+-job-worker-count
+5
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-d3d12
+-name
+AssetImport
+Successfully changed project path to: C:/Users/acer/ForestSurvivor
+C:/Users/acer/ForestSurvivor
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [2580]  Target information:
+
+Player connection [2580] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [2580] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 5
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: 4777c59aa0630817378ac90618c71668
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: true
+  - Service working directory: Library/DataStore/
+Refreshing native plugins compatible for Editor in 15.44 ms, found 5 plugins.
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.7f1 (b22767f04f04)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/acer/ForestSurvivor/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 3050 6GB Laptop GPU (ID=0x25ac)
+    Vendor:          NVIDIA
+    VRAM:            6001 MB
+    App VRAM Budget: 5233 MB
+    Driver:          32.0.16.1091
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56788
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.004600 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.995 seconds
+Domain Reload Profiling: 1807ms
+	BeginReloadAssembly (182ms)
+	RebuildCommonClasses (6ms)
+	RebuildNativeTypeToScriptingClass (21ms)
+	initialDomainReloadingComplete (115ms)
+	LoadAllAssembliesAndSetupDomain (485ms)
+		LoadAssemblies (178ms)
+		TypeCache.Refresh (299ms)
+			TypeCache.ScanAssembly (278ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (997ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (171ms)
+			ProcessInitializeOnLoadAttributes (174ms)
+			ProcessInitializeOnLoadMethodAttributes (482ms)
+Initializing Unity extensions:
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 18968167660182-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Curl error 6: Could not resolve host: cdp.cloud.unity3d.com
+Curl error 6: Could not resolve host: cdp.cloud.unity3d.com
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 9.95 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Refreshing native plugins compatible for Editor in 3.84 ms, found 5 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.448 seconds
+Domain Reload Profiling: 3246ms
+	BeginReloadAssembly (366ms)
+		DisableScriptedObjects (17ms)
+		CreateAndSetChildDomain (58ms)
+	RebuildCommonClasses (14ms)
+	RebuildNativeTypeToScriptingClass (25ms)
+	initialDomainReloadingComplete (121ms)
+	LoadAllAssembliesAndSetupDomain (1272ms)
+		LoadAssemblies (729ms)
+		TypeCache.Refresh (315ms)
+			TypeCache.ScanAssembly (292ms)
+		AnalyzeDomain (134ms)
+			BuildScriptInfoCaches (122ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (1449ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (187ms)
+			ProcessInitializeOnLoadAttributes (517ms)
+			ProcessInitializeOnLoadMethodAttributes (379ms)
+			AfterProcessingInitializeOnLoad (15ms)
+		AwakeInstancesAfterBackupRestoration (12ms)
+AcceleratorClientConnectionCallback - disconnected - :0
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Refreshing native plugins compatible for Editor in 4.73 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Curl error 6: Could not resolve host: config.uca.cloud.unity3d.com
+Curl error 6: Could not resolve host: config.uca.cloud.unity3d.com
+Unloading 7605 unused Assets / (7.8 MB). Loaded Objects now: 8599.
+Memory consumption went from 370.3 MB to 362.5 MB.
+Total: 14.040300 ms (FindLiveObjects: 1.446300 ms CreateObjectMapping: 0.902300 ms MarkObjects: 8.747600 ms  DeleteObjects: 2.649800 ms)
+
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T01:51:05.2107663Z
+  Time since last request: 2727.05483129999993 seconds.
+  importAddress: GUID: f071119e673941d4eb0a062843384357 - Path: Assets/Scripts/BackgroundMusicManager.cs - Importer: PreviewImporter
+Importing 'GUID: f071119e673941d4eb0a062843384357 - Path: Assets/Scripts/BackgroundMusicManager.cs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f071119e673941d4eb0a062843384357' -> (Import Result ID: '8e1b6f1923c96c9b8a21d825a0b15b7f') in 0.023 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e4ee44ab4584ccfe158d1881f10ee47d DependenciesID=0679f350cc34c3501bcb3fc337f512f6 StaticDependenciesID=0eb15529ee8de3f78cc9af2a692dd992 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 3.97 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (3.0 MB). Loaded Objects now: 8601.
+Memory consumption went from 363.3 MB to 360.3 MB.
+Total: 11.441200 ms (FindLiveObjects: 1.071200 ms CreateObjectMapping: 0.449200 ms MarkObjects: 8.799300 ms  DeleteObjects: 0.839600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T01:54:16.4422881Z
+  Time since last request: 191.19027629999999 seconds.
+  importAddress: GUID: dc36b3fdc14f47ebb36fd484a67e268a - Path: Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Electronic Highway Sign SDF.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: dc36b3fdc14f47ebb36fd484a67e268a - Path: Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Electronic Highway Sign SDF.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: dc36b3fdc14f47ebb36fd484a67e268a' -> (Import Result ID: '94526419691c81288d26771f58fe58b8') in 0.183 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7434fb81361d242ce98ce82a56cb46b0 DependenciesID=ea18a290c6174e7d13918edb743c6f61 StaticDependenciesID=02ebfe4106cc3d0ac4028dafbe4ce68f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:09:38.4753736Z
+  Time since last request: 921.8338407 seconds.
+  importAddress: GUID: b89bda232da5a5c448bf71625be16f5a - Path: Assets/Scenes/ForestSurvival.unity - Importer: PreviewImporter
+Importing 'GUID: b89bda232da5a5c448bf71625be16f5a - Path: Assets/Scenes/ForestSurvival.unity - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b89bda232da5a5c448bf71625be16f5a' -> (Import Result ID: 'a951056fdf29df2a1cf303fdc7a4bcb6') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c3bbffd2facc2bcf8b3d72f83a4e52c3 DependenciesID=e4d2c252796f70ef897dc00a0e0c029e StaticDependenciesID=07761ed69c701c06749acfc665461ad7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 3.56 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (2.9 MB). Loaded Objects now: 8601.
+Memory consumption went from 365.3 MB to 362.4 MB.
+Total: 13.309700 ms (FindLiveObjects: 3.139700 ms CreateObjectMapping: 0.453200 ms MarkObjects: 8.749000 ms  DeleteObjects: 0.714700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:23:10.9956095Z
+  Time since last request: 812.49631839999995 seconds.
+  importAddress: GUID: 2e498d1c8094910479dc3e1b768306a4 - Path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 2e498d1c8094910479dc3e1b768306a4 - Path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 2e498d1c8094910479dc3e1b768306a4' -> (Import Result ID: 'edae75ae27c9284a63163332193e71b0') in 0.022 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c7a254a59a370f6e6a4c2d5d6d69fa00 DependenciesID=0b10b35fec9001f18d23eec6335a6023 StaticDependenciesID=3b0158d7fdf30e5159b53fe443f763ff 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:23:11.0357579Z
+  Time since last request: 0.0009561 seconds.
+  importAddress: GUID: 8a89fa14b10d46a99122fd4f73fca9a2 - Path: Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Anton SDF.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 8a89fa14b10d46a99122fd4f73fca9a2 - Path: Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Anton SDF.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 8a89fa14b10d46a99122fd4f73fca9a2' -> (Import Result ID: 'ecea5914df57b105f523885f7c461ea6') in 0.037 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=11d64d7f7809eae0430a7a668956028b DependenciesID=7c304a49b1d4b9bdcb1fb7e64ad75746 StaticDependenciesID=e66bc8a0880e6b08b2a65f6e641ad21a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 5.11 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (3.0 MB). Loaded Objects now: 8601.
+Memory consumption went from 365.4 MB to 362.4 MB.
+Total: 12.856200 ms (FindLiveObjects: 0.877000 ms CreateObjectMapping: 0.401300 ms MarkObjects: 10.483600 ms  DeleteObjects: 0.858200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:38:51.8928561Z
+  Time since last request: 940.8019213 seconds.
+  importAddress: GUID: edd9c7f00a0418543b0919f83178e0a5 - Path: Assets/Scenes/anhwen.png - Importer: PreviewImporter
+Importing 'GUID: edd9c7f00a0418543b0919f83178e0a5 - Path: Assets/Scenes/anhwen.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: edd9c7f00a0418543b0919f83178e0a5' -> (Import Result ID: 'f16dce79ea67413adc0cceddc93d2758') in 0.171 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f3e3eb64ef5e1232f6c2f2c023541986 DependenciesID=5fe1a60750e59c18495133dc17ade751 StaticDependenciesID=964b67ab7bfd2b62215b03cae0c6b016 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:38:52.2984909Z
+  Time since last request: 0.2160179 seconds.
+  importAddress: GUID: edd9c7f00a0418543b0919f83178e0a5 - Path: Assets/Scenes/anhwen.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: edd9c7f00a0418543b0919f83178e0a5 - Path: Assets/Scenes/anhwen.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: edd9c7f00a0418543b0919f83178e0a5' -> (Import Result ID: '07337901510223ee1c42f13be6515cef') in 0.042 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=69ccb3de9a3875a3f8f287b3393a54cf DependenciesID=91ace40d161b63c3ab1a821f47f380ea StaticDependenciesID=8859d4e654d29f427cfeb8206df4e507 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:39:05.0778445Z
+  Time since last request: 12.7207111 seconds.
+  importAddress: GUID: edd9c7f00a0418543b0919f83178e0a5 - Path: Assets/Sprites/anhwen.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: edd9c7f00a0418543b0919f83178e0a5 - Path: Assets/Sprites/anhwen.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: edd9c7f00a0418543b0919f83178e0a5' -> (Import Result ID: '81c4fbecafc190a5b48280d65b6656e7') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=67c427aff75b93113f4d7c2ce5c28691 DependenciesID=a091b5a65746851b55f18f52c9ac7117 StaticDependenciesID=8859d4e654d29f427cfeb8206df4e507 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 3.75 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (3.0 MB). Loaded Objects now: 8607.
+Memory consumption went from 367.2 MB to 364.2 MB.
+Total: 16.877600 ms (FindLiveObjects: 1.038500 ms CreateObjectMapping: 0.432100 ms MarkObjects: 10.989300 ms  DeleteObjects: 3.935600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:41:41.9386669Z
+  Time since last request: 156.83970020000001 seconds.
+  importAddress: GUID: 5302535af1044152a457ed104f1f4b91 - Path: Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Roboto-Bold SDF.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 5302535af1044152a457ed104f1f4b91 - Path: Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Roboto-Bold SDF.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 5302535af1044152a457ed104f1f4b91' -> (Import Result ID: 'ed207a54705e866206d0903a05bdbd74') in 0.069 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e77305b8872cfaf11a38684ce6f27a47 DependenciesID=de73d21398ff81d160f51ef5b6357f5c StaticDependenciesID=831ca1f5f4046680811ae0884d2e2cf4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:45:54.3474715Z
+  Time since last request: 252.3232481 seconds.
+  importAddress: GUID: 2e498d1c8094910479dc3e1b768306a4 - Path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset - Importer: PreviewImporter
+Importing 'GUID: 2e498d1c8094910479dc3e1b768306a4 - Path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 2e498d1c8094910479dc3e1b768306a4' -> (Import Result ID: 'acb7551492a6acd665f74a743680fc47') in 0.555 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9d5d96b9154c7150e7e43fdac4f9ff1c DependenciesID=3981bcc4b0da1e1a2b8308dd78c09e13 StaticDependenciesID=4bff7070718800451304b344e0e24fb8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:45:54.9214709Z
+  Time since last request: 0.0000434 seconds.
+  importAddress: GUID: dc36b3fdc14f47ebb36fd484a67e268a - Path: Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Electronic Highway Sign SDF.asset - Importer: PreviewImporter
+Importing 'GUID: dc36b3fdc14f47ebb36fd484a67e268a - Path: Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Electronic Highway Sign SDF.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: dc36b3fdc14f47ebb36fd484a67e268a' -> (Import Result ID: '29a7dec5c4268426875a886f0d0ccda8') in 0.038 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bdaceafbb7781976a58468a71f9b198b DependenciesID=e4f208761371de24fb83a8b4dd90a50c StaticDependenciesID=1fdc3cd2c45ccb549266d1f716df8eab 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:45:54.9843241Z
+  Time since last request: 0.0024086 seconds.
+  importAddress: GUID: 2ddca8f46aa0838419d568affb0ca6b4 - Path: Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Roboto-Bold SDF - HDRP Unlit.mat - Importer: PreviewImporter
+Importing 'GUID: 2ddca8f46aa0838419d568affb0ca6b4 - Path: Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Roboto-Bold SDF - HDRP Unlit.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 2ddca8f46aa0838419d568affb0ca6b4' -> (Import Result ID: '1025873c4a54a09d91af9bf8f5a85cfc') in 0.072 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=43fc84dbb49b1f2e547ef807c3663fb9 DependenciesID=e0302ce99e508e77945ee855493ccb90 StaticDependenciesID=ee7dcc7b785ee778317ee80a0a873595 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:45:55.0801539Z
+  Time since last request: 0.0023534 seconds.
+  importAddress: GUID: 90722b8bd74d9aa49958562aff7bdf76 - Path: Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Roboto-Bold SDF - URP.mat - Importer: PreviewImporter
+Importing 'GUID: 90722b8bd74d9aa49958562aff7bdf76 - Path: Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Roboto-Bold SDF - URP.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 90722b8bd74d9aa49958562aff7bdf76' -> (Import Result ID: '87feff383ece8bcc72a9c4040ebc5298') in 0.098 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7cbd3c2b178727ff418b984952d6dfdc DependenciesID=4a90ea79a799b38fbe461ed5e03217c9 StaticDependenciesID=f45f2242bdb4ecf94f25cf624ed7c66c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:45:55.2048552Z
+  Time since last request: 0.008019 seconds.
+  importAddress: GUID: e6b276ec991f467aa14ef1f3cc665993 - Path: Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Roboto-Bold SDF - Surface.mat - Importer: PreviewImporter
+Importing 'GUID: e6b276ec991f467aa14ef1f3cc665993 - Path: Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Roboto-Bold SDF - Surface.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: e6b276ec991f467aa14ef1f3cc665993' -> (Import Result ID: 'f216b8029926581d54c1978263ea5317') in 0.044 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4e10dec4d63088f89ae13e49133a7e9e DependenciesID=48b97fae77acdccbe0b07bd0b242df46 StaticDependenciesID=fd56c00697f3f2031fecb39c86494dff 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:45:55.2735545Z
+  Time since last request: 0.0016498 seconds.
+  importAddress: GUID: 5302535af1044152a457ed104f1f4b91 - Path: Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Roboto-Bold SDF.asset - Importer: PreviewImporter
+Importing 'GUID: 5302535af1044152a457ed104f1f4b91 - Path: Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Roboto-Bold SDF.asset - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 5302535af1044152a457ed104f1f4b91' -> (Import Result ID: '3ce31355656449a6b25b155c57a0a033') in 0.065 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ff0a81a3a5a57ac9109be4d6273b500b DependenciesID=b6a559daffd3e750ef1b2c13fbeb7184 StaticDependenciesID=0d0ce94d65203349ca1c9ac31bede982 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:45:55.5792679Z
+  Time since last request: 0.2249972 seconds.
+  importAddress: GUID: 749b9069dc4742c5bfa5c74644049926 - Path: Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Anton SDF - Drop Shadow.mat - Importer: PreviewImporter
+Importing 'GUID: 749b9069dc4742c5bfa5c74644049926 - Path: Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Anton SDF - Drop Shadow.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 749b9069dc4742c5bfa5c74644049926' -> (Import Result ID: 'dd8bd7aea93e86d576be75a00ee86aea') in 0.031 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=feb7e4e2537c3a88859b6bd440881dd9 DependenciesID=7b792616181fb25ceab9000dbd4f3eab StaticDependenciesID=73e3ecc7aa83048051fbbc6c629a1ea4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:45:55.6375862Z
+  Time since last request: 0.0026418 seconds.
+  importAddress: GUID: 6522f30e342599e4e9dd4cc2cc03c830 - Path: Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Anton SDF - Sunny Days.mat - Importer: PreviewImporter
+Importing 'GUID: 6522f30e342599e4e9dd4cc2cc03c830 - Path: Assets/TextMesh Pro/Examples & Extras/Resources/Fonts & Materials/Anton SDF - Sunny Days.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 6522f30e342599e4e9dd4cc2cc03c830' -> (Import Result ID: 'd2c6712950095fd4d02877f7a1909434') in 0.035 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4d125788c2a7586de41223f44d236ec3 DependenciesID=74ff8030f0ba383f97774ba249242895 StaticDependenciesID=7b917ef1ec56f48d48b801dce1d4136f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 4.93 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (3.0 MB). Loaded Objects now: 8744.
+Memory consumption went from 375.6 MB to 372.6 MB.
+Total: 17.904800 ms (FindLiveObjects: 1.088900 ms CreateObjectMapping: 0.698900 ms MarkObjects: 14.715500 ms  DeleteObjects: 1.090600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:46:00.741488Z
+  Time since last request: 5.0470725 seconds.
+  importAddress: GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8 - Path: Assets/Prefabs/Weapons/Enemy_Shooter.prefab - Importer: PreviewImporter
+Importing 'GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8 - Path: Assets/Prefabs/Weapons/Enemy_Shooter.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8' -> (Import Result ID: 'cf40cb65b4d659db95e7154140f729cb') in 0.069 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2886c70d4f14778f9340e3f9089e85c6 DependenciesID=d7a0ba57a3cf123a968ad657d581fe8b StaticDependenciesID=22268dd68590ddaa5caeb7012a0bb9eb 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 36
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:46:00.8326715Z
+  Time since last request: 0.0020024 seconds.
+  importAddress: GUID: 40cddb436d592204a8942f6abc587302 - Path: Assets/Prefabs/Weapons/Enemy_CircleShooter.prefab - Importer: PreviewImporter
+Importing 'GUID: 40cddb436d592204a8942f6abc587302 - Path: Assets/Prefabs/Weapons/Enemy_CircleShooter.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 40cddb436d592204a8942f6abc587302' -> (Import Result ID: '6a1f2c1275ecd0191e912ec35bf3831a') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ad71f0d143f0dede1aea8df19413fae5 DependenciesID=244d4544ad28d794f660eec91f5f4bc3 StaticDependenciesID=979ba531264b03f1c875642e8686a0b4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 36
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:46:01.0501308Z
+  Time since last request: 0.1776556 seconds.
+  importAddress: GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 70da956577b45a74281bb78f8f27c50a' -> (Import Result ID: 'aa5bc53c57567a087f71b15715685c5c') in 0.036 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=26761d9cc9a574a8451ae2dae5c4e9e6 DependenciesID=a4aa7c264c071efe71775f22e1b2c4a0 StaticDependenciesID=322e99ae7558dc16b5c926f26cd0d36a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:46:02.4529997Z
+  Time since last request: 1.3506669 seconds.
+  importAddress: GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: PreviewImporter
+Importing 'GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 70da956577b45a74281bb78f8f27c50a' -> (Import Result ID: '6ef3005f90972fe64d987cd78e52e6cb') in 0.043 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=424d51ab6a1f706f7093c2d6b06b9fee DependenciesID=42e2919cf0c76c559abcfdc286f815b7 StaticDependenciesID=40b9e1f8fdea4539a1aee2fdd8a70bee 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:46:02.5141864Z
+  Time since last request: 0.0013572 seconds.
+  importAddress: GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8 - Path: Assets/Prefabs/Weapons/Enemy_Shooter.prefab - Importer: PreviewImporter
+Importing 'GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8 - Path: Assets/Prefabs/Weapons/Enemy_Shooter.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8' -> (Import Result ID: '0dd3eadfa4f3357c9d83f4867dfc0c38') in 0.022 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2886c70d4f14778f9340e3f9089e85c6 DependenciesID=d6a61782342b6302f541a2ccb0b77bf6 StaticDependenciesID=22268dd68590ddaa5caeb7012a0bb9eb 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 36
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:46:03.4277263Z
+  Time since last request: 0.8695073 seconds.
+  importAddress: GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 70da956577b45a74281bb78f8f27c50a' -> (Import Result ID: '11df5f089abae783c9f19823488ab029') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f2a8b5df288e5795e8ad6f10a707cd44 DependenciesID=159b85cd7d46afcdd1436bdc872f0658 StaticDependenciesID=70761c8c77c14ee437526a5d5f54df03 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:46:09.6105679Z
+  Time since last request: 6.1551129 seconds.
+  importAddress: GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: PreviewImporter
+Importing 'GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 70da956577b45a74281bb78f8f27c50a' -> (Import Result ID: 'cfc1f2309bf243acda02f6574b8f9cf0') in 0.040 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ebf02e1d26e4ec53a0e347a435506573 DependenciesID=d43d11be5016f7890dd6a4eb861b5eec StaticDependenciesID=c44019433266a47e9540ed4f9993d21e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 14
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:46:09.6719242Z
+  Time since last request: 0.0047509 seconds.
+  importAddress: GUID: 40cddb436d592204a8942f6abc587302 - Path: Assets/Prefabs/Weapons/Enemy_CircleShooter.prefab - Importer: PreviewImporter
+Importing 'GUID: 40cddb436d592204a8942f6abc587302 - Path: Assets/Prefabs/Weapons/Enemy_CircleShooter.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 40cddb436d592204a8942f6abc587302' -> (Import Result ID: '76c4c5f123856c494d2fd7387c09a1b1') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ad71f0d143f0dede1aea8df19413fae5 DependenciesID=bb13be1e5fe0aa41e8e9713c80f1d32f StaticDependenciesID=979ba531264b03f1c875642e8686a0b4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 39
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:46:10.5728011Z
+  Time since last request: 0.8655265 seconds.
+  importAddress: GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 70da956577b45a74281bb78f8f27c50a' -> (Import Result ID: 'f1a1ffd2dbc0ee12e607ca03a7c1ef57') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2213cb7f5ae2d16ae84e22bec2af6afc DependenciesID=3034372344b239a54b6e756019d1049d StaticDependenciesID=d420066f44ed4474f822825c3a8c195c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 11
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:46:13.805208Z
+  Time since last request: 3.2082729 seconds.
+  importAddress: GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: PreviewImporter
+Importing 'GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 70da956577b45a74281bb78f8f27c50a' -> (Import Result ID: '8ce7c3d58c944e7134d431a2e37849dc') in 0.036 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=589113ed3fb1005c7cf149975ca9d133 DependenciesID=fabe6cca365bdf41a4a329832c254217 StaticDependenciesID=05ba12f20b28116bbad0559c816b42fc 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 14
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:46:14.7816843Z
+  Time since last request: 0.9258507 seconds.
+  importAddress: GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 70da956577b45a74281bb78f8f27c50a' -> (Import Result ID: 'deac64cfd490d5bb7d38e24f19b12c17') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c341ee031acd6a8b78b979db39ea5526 DependenciesID=835ab6d783ec6da0426c57572b82c45b StaticDependenciesID=174c8bcbc95311e6a8cda950aab97d00 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:46:16.2958559Z
+  Time since last request: 1.4902205 seconds.
+  importAddress: GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: PreviewImporter
+Importing 'GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 70da956577b45a74281bb78f8f27c50a' -> (Import Result ID: '00fea3f47061c21bf3d83cbd648ae10d') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=589113ed3fb1005c7cf149975ca9d133 DependenciesID=66468033680ef7e5b882a1779542103d StaticDependenciesID=1d60aa864a852fd80c299b6e31ea580f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:46:16.3332306Z
+  Time since last request: 0.0090685 seconds.
+  importAddress: GUID: 40cddb436d592204a8942f6abc587302 - Path: Assets/Prefabs/Weapons/Enemy_CircleShooter.prefab - Importer: PreviewImporter
+Importing 'GUID: 40cddb436d592204a8942f6abc587302 - Path: Assets/Prefabs/Weapons/Enemy_CircleShooter.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 40cddb436d592204a8942f6abc587302' -> (Import Result ID: 'a234d59f2bcb5a2f7af15cfbded05fe9') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ad71f0d143f0dede1aea8df19413fae5 DependenciesID=fa47224c6adc300a2ecebf62ec3d8f41 StaticDependenciesID=979ba531264b03f1c875642e8686a0b4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 36
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:46:17.2695171Z
+  Time since last request: 0.9033194 seconds.
+  importAddress: GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 70da956577b45a74281bb78f8f27c50a' -> (Import Result ID: 'bd29a7edba3b76ec729fd36bebea5678') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2b105a595b20370403ab750767a5f59b DependenciesID=6d7c4c4f1bee2d25ad6f8a63fe7b4967 StaticDependenciesID=972501d961a6fe00b84116b2cc567553 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:46:23.7491948Z
+  Time since last request: 6.4598482 seconds.
+  importAddress: GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: PreviewImporter
+Importing 'GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 70da956577b45a74281bb78f8f27c50a' -> (Import Result ID: 'cdf5a15ce6bc164a7f7380ecfc5148ac') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=589113ed3fb1005c7cf149975ca9d133 DependenciesID=6028b8bcd4163245cfee779cd8345f3e StaticDependenciesID=6787d5d480ae45fb8514cbda0521f1f8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:46:23.7908722Z
+  Time since last request: 0.0145062 seconds.
+  importAddress: GUID: 40cddb436d592204a8942f6abc587302 - Path: Assets/Prefabs/Weapons/Enemy_CircleShooter.prefab - Importer: PreviewImporter
+Importing 'GUID: 40cddb436d592204a8942f6abc587302 - Path: Assets/Prefabs/Weapons/Enemy_CircleShooter.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 40cddb436d592204a8942f6abc587302' -> (Import Result ID: '62a31cc46e5cd6b5567ec3ca7aaafb04') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ad71f0d143f0dede1aea8df19413fae5 DependenciesID=ba71961fd34fa415f6cbb20e5e5827ed StaticDependenciesID=979ba531264b03f1c875642e8686a0b4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 36
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:46:24.718569Z
+  Time since last request: 0.8948042 seconds.
+  importAddress: GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 70da956577b45a74281bb78f8f27c50a' -> (Import Result ID: '7352c4cdf4117a962b79c6dcd5ec9af3') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7252c2a36eb4ee0eb953d55e051e192f DependenciesID=af1712d07809f6d742faa625bdbb0a4c StaticDependenciesID=c365018a9cd34516902f2e316b0f18fa 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:46:31.9932533Z
+  Time since last request: 7.2447224 seconds.
+  importAddress: GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: PreviewImporter
+Importing 'GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 70da956577b45a74281bb78f8f27c50a' -> (Import Result ID: '0d89fca4fb6cb0ad333558cb50ef1da0') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8b8357931bd9365b8f86085f572c1ee9 DependenciesID=6acef5a0209d65ce91acc981cc837941 StaticDependenciesID=61531612650e6992bb9b175da609774e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 8
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:46:32.0332523Z
+  Time since last request: 0.019418 seconds.
+  importAddress: GUID: 40cddb436d592204a8942f6abc587302 - Path: Assets/Prefabs/Weapons/Enemy_CircleShooter.prefab - Importer: PreviewImporter
+Importing 'GUID: 40cddb436d592204a8942f6abc587302 - Path: Assets/Prefabs/Weapons/Enemy_CircleShooter.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 40cddb436d592204a8942f6abc587302' -> (Import Result ID: '09809113d6717de540f127fbfdf492f6') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ad71f0d143f0dede1aea8df19413fae5 DependenciesID=322a82a6278d27ae231965bc1e0d2b15 StaticDependenciesID=979ba531264b03f1c875642e8686a0b4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 36
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:46:32.9696316Z
+  Time since last request: 0.9029394 seconds.
+  importAddress: GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 70da956577b45a74281bb78f8f27c50a' -> (Import Result ID: '85eb97271f6811ce205af5ab80f2572e') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dab82d948438c33cbe62b611e0871a1e DependenciesID=115951c93d0e898e914507a034b384c0 StaticDependenciesID=4b0887e1f140bb1deb8bf3718ef1c1f1 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 8
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:46:43.6387752Z
+  Time since last request: 10.6392255 seconds.
+  importAddress: GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: PreviewImporter
+Importing 'GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 70da956577b45a74281bb78f8f27c50a' -> (Import Result ID: 'dba8c5c5dfdde63740a3e6337b387a4f') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=68491f5f5f3a7a3388f477cba6c02e8c DependenciesID=450a62a0547adc232ce1cb368a39f45b StaticDependenciesID=386cbe435e5e40ad3439560940b44be3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:46:43.6972844Z
+  Time since last request: 0.0280796 seconds.
+  importAddress: GUID: 40cddb436d592204a8942f6abc587302 - Path: Assets/Prefabs/Weapons/Enemy_CircleShooter.prefab - Importer: PreviewImporter
+Importing 'GUID: 40cddb436d592204a8942f6abc587302 - Path: Assets/Prefabs/Weapons/Enemy_CircleShooter.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 40cddb436d592204a8942f6abc587302' -> (Import Result ID: '89f8dbfa0f661f9635b5ce6044ae3fbf') in 0.018 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ad71f0d143f0dede1aea8df19413fae5 DependenciesID=bedb02350c04a8f2609e3a6d140040b3 StaticDependenciesID=979ba531264b03f1c875642e8686a0b4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 38
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:46:44.6245748Z
+  Time since last request: 0.8927419 seconds.
+  importAddress: GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 70da956577b45a74281bb78f8f27c50a' -> (Import Result ID: '49acd1be38e62a1723139e8c198a85f4') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d0f1e85f3db2619fcd05e5d563da61d2 DependenciesID=e68c1d05de0cd8dce4b13cfc3b4c7d46 StaticDependenciesID=5732da9d691592415ac354e50af96fee 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:46:47.7915386Z
+  Time since last request: 3.1413495 seconds.
+  importAddress: GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: PreviewImporter
+Importing 'GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 70da956577b45a74281bb78f8f27c50a' -> (Import Result ID: 'a2d0309ee00a6c9d6ed47c2323f62e57') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=96ca66d33f9fda09e323945e7c05e3b4 DependenciesID=4a91ca10b348a2fe1c1f2bf05d3b13ba StaticDependenciesID=7c652b373ae7151ee79f73789cfb107d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 8
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:46:47.8481402Z
+  Time since last request: 0.0279738 seconds.
+  importAddress: GUID: 40cddb436d592204a8942f6abc587302 - Path: Assets/Prefabs/Weapons/Enemy_CircleShooter.prefab - Importer: PreviewImporter
+Importing 'GUID: 40cddb436d592204a8942f6abc587302 - Path: Assets/Prefabs/Weapons/Enemy_CircleShooter.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 40cddb436d592204a8942f6abc587302' -> (Import Result ID: '7eab224369aaf70b74aca2e13690d0f1') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ad71f0d143f0dede1aea8df19413fae5 DependenciesID=1d2ccfed4c334342304cf3fdf41bde8f StaticDependenciesID=979ba531264b03f1c875642e8686a0b4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 36
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:46:48.7655213Z
+  Time since last request: 0.8892289 seconds.
+  importAddress: GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 70da956577b45a74281bb78f8f27c50a' -> (Import Result ID: 'ac69516ca35c0af547fc43e80fde04ce') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=87723c1b4e364396fcb5a59b9060885e DependenciesID=9443ea0ec7eeac143735ffd62f53191a StaticDependenciesID=52e4ee72c8d07d1d751f7ce717892e7e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 8
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 3.49 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 27 unused Assets / (3.0 MB). Loaded Objects now: 8746.
+Memory consumption went from 376.7 MB to 373.6 MB.
+Total: 11.046400 ms (FindLiveObjects: 0.919200 ms CreateObjectMapping: 0.442300 ms MarkObjects: 8.805400 ms  DeleteObjects: 0.671200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 4.50 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (3.0 MB). Loaded Objects now: 8746.
+Memory consumption went from 378.7 MB to 375.7 MB.
+Total: 13.861500 ms (FindLiveObjects: 1.418400 ms CreateObjectMapping: 0.586300 ms MarkObjects: 10.658700 ms  DeleteObjects: 0.921400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:47:36.0643637Z
+  Time since last request: 47.2780667 seconds.
+  importAddress: GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8 - Path: Assets/Prefabs/Weapons/Enemy_Shooter.prefab - Importer: PreviewImporter
+Importing 'GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8 - Path: Assets/Prefabs/Weapons/Enemy_Shooter.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c2a56cc2a28e1d94bbcf38f4fb418ac8' -> (Import Result ID: 'b7494694c4980b1c9d4ba71197467f39') in 0.019 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2886c70d4f14778f9340e3f9089e85c6 DependenciesID=9e865922c54821fbeec299ec363c7358 StaticDependenciesID=22268dd68590ddaa5caeb7012a0bb9eb 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 36
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:47:36.631016Z
+  Time since last request: 0.5303499 seconds.
+  importAddress: GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 70da956577b45a74281bb78f8f27c50a' -> (Import Result ID: '6400f2109ea4d14376de0899746f6b18') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=88f64a1b95719a3670295dc5c31afae4 DependenciesID=e66d0881d9a98d6a8c9502d2b0d0ff15 StaticDependenciesID=bf51b753c4d48e7fa22df29bafa20fa8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:47:37.0760433Z
+  Time since last request: 0.4181448 seconds.
+  importAddress: GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: PreviewImporter
+Importing 'GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 70da956577b45a74281bb78f8f27c50a' -> (Import Result ID: '2516b9d90c0cf301b641805862fc1463') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=424d51ab6a1f706f7093c2d6b06b9fee DependenciesID=1d56b7832ad18768dfc36f0e3c44bb88 StaticDependenciesID=ff8bfa812e8b1216d8f633313e2f4d7a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:47:37.1317953Z
+  Time since last request: 0.0332581 seconds.
+  importAddress: GUID: 40cddb436d592204a8942f6abc587302 - Path: Assets/Prefabs/Weapons/Enemy_CircleShooter.prefab - Importer: PreviewImporter
+Importing 'GUID: 40cddb436d592204a8942f6abc587302 - Path: Assets/Prefabs/Weapons/Enemy_CircleShooter.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 40cddb436d592204a8942f6abc587302' -> (Import Result ID: '9328661163a210d39893c77916040cc0') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ad71f0d143f0dede1aea8df19413fae5 DependenciesID=e69bce467f534655f629b7f6f0fbf949 StaticDependenciesID=979ba531264b03f1c875642e8686a0b4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 36
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:47:38.0486082Z
+  Time since last request: 0.8854427 seconds.
+  importAddress: GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 70da956577b45a74281bb78f8f27c50a' -> (Import Result ID: '4d28f8e21e7c58535e332acf8c9ae5a3') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=eb6498f291a44edafd926636ebacaaab DependenciesID=ca762b7accae4a352ad5d9f216f5797f StaticDependenciesID=31858426662a97b41c39ce1e0e928278 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:48:17.6644705Z
+  Time since last request: 39.5937487 seconds.
+  importAddress: GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: PreviewImporter
+Importing 'GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 70da956577b45a74281bb78f8f27c50a' -> (Import Result ID: 'ed44cb6fd3ce4ac8f2b793d0e60dc924') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=589113ed3fb1005c7cf149975ca9d133 DependenciesID=5265c81c190ea047a138355df3fc2c6c StaticDependenciesID=cc1228cb55b2b8e2f1f6d5487d5c3530 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:48:17.7045212Z
+  Time since last request: 0.0131983 seconds.
+  importAddress: GUID: 40cddb436d592204a8942f6abc587302 - Path: Assets/Prefabs/Weapons/Enemy_CircleShooter.prefab - Importer: PreviewImporter
+Importing 'GUID: 40cddb436d592204a8942f6abc587302 - Path: Assets/Prefabs/Weapons/Enemy_CircleShooter.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 40cddb436d592204a8942f6abc587302' -> (Import Result ID: 'e0a67901341adc1559113692ef37cc54') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ad71f0d143f0dede1aea8df19413fae5 DependenciesID=5f961711dc30dd8ca8e5f1a627b6442c StaticDependenciesID=979ba531264b03f1c875642e8686a0b4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 36
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:48:18.640053Z
+  Time since last request: 0.9030817 seconds.
+  importAddress: GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 70da956577b45a74281bb78f8f27c50a' -> (Import Result ID: '8f13c03ddadbcf1ec0d08d4b34e51a74') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6ead177a75ea3459c59c4f4132355425 DependenciesID=37c5eed06b99662ac1cd1a922efe8b16 StaticDependenciesID=1369dde649d23ffd7a7ef3e65eaa5bcd 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:48:20.2176135Z
+  Time since last request: 1.5494155 seconds.
+  importAddress: GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: PreviewImporter
+Importing 'GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 70da956577b45a74281bb78f8f27c50a' -> (Import Result ID: '9df8ae711f314bb7ac290c50b627e938') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=589113ed3fb1005c7cf149975ca9d133 DependenciesID=744b71cccf9077eca6e949179e4442c4 StaticDependenciesID=e7f273b5a3a09eb8661a1a674f1a0992 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:48:20.2488055Z
+  Time since last request: 0.0057679 seconds.
+  importAddress: GUID: 40cddb436d592204a8942f6abc587302 - Path: Assets/Prefabs/Weapons/Enemy_CircleShooter.prefab - Importer: PreviewImporter
+Importing 'GUID: 40cddb436d592204a8942f6abc587302 - Path: Assets/Prefabs/Weapons/Enemy_CircleShooter.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 40cddb436d592204a8942f6abc587302' -> (Import Result ID: '621d83c00d392d1973c0014a7d0b2b65') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ad71f0d143f0dede1aea8df19413fae5 DependenciesID=4e329576fb6a3f5aa75a831d164bdff8 StaticDependenciesID=979ba531264b03f1c875642e8686a0b4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 38
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:48:21.1959767Z
+  Time since last request: 0.9187067 seconds.
+  importAddress: GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 70da956577b45a74281bb78f8f27c50a' -> (Import Result ID: '1b80ac7cb0a8722e01718629c7e89563') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d1a5c7b9017bc50a3552c9abde0b21b3 DependenciesID=404cb45f330a7cfa855f5e48f542b4f8 StaticDependenciesID=44b44b100e4052d1ab752960ffbc80cc 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:48:37.0700442Z
+  Time since last request: 15.8536086 seconds.
+  importAddress: GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: PreviewImporter
+Importing 'GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 70da956577b45a74281bb78f8f27c50a' -> (Import Result ID: '7097978f39b8e6b1704edf3858ca3c61') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=589113ed3fb1005c7cf149975ca9d133 DependenciesID=0ac2ec13897cad18b01e59704223bed9 StaticDependenciesID=d11e787265328e6411415e50d9c25cb6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:48:37.1217861Z
+  Time since last request: 0.0118917 seconds.
+  importAddress: GUID: 40cddb436d592204a8942f6abc587302 - Path: Assets/Prefabs/Weapons/Enemy_CircleShooter.prefab - Importer: PreviewImporter
+Importing 'GUID: 40cddb436d592204a8942f6abc587302 - Path: Assets/Prefabs/Weapons/Enemy_CircleShooter.prefab - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 40cddb436d592204a8942f6abc587302' -> (Import Result ID: '22c63a45315d74058f3efd81f1d15f0d') in 0.020 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ad71f0d143f0dede1aea8df19413fae5 DependenciesID=c2eb4336d5e0988aca017bf9224abb3c StaticDependenciesID=979ba531264b03f1c875642e8686a0b4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 38
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T02:48:38.057529Z
+  Time since last request: 0.8885499 seconds.
+  importAddress: GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 70da956577b45a74281bb78f8f27c50a - Path: Assets/Prefabs/Weapons/EnemyBullet.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 70da956577b45a74281bb78f8f27c50a' -> (Import Result ID: 'a460831380e35f6a890cd17020ea8103') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=93ca6837aa29b5bb2dd015c8295c11d1 DependenciesID=3a1cef007020789442e9611e4a312950 StaticDependenciesID=82342a47d3f59008ffab9e70ed03d4db 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 4.41 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (2.9 MB). Loaded Objects now: 8746.
+Memory consumption went from 376.7 MB to 373.7 MB.
+Total: 15.636500 ms (FindLiveObjects: 1.051400 ms CreateObjectMapping: 0.364800 ms MarkObjects: 12.932400 ms  DeleteObjects: 0.994000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-11-29T03:09:14.3828008Z
+  Time since last request: 1236.28612290000001 seconds.
+  importAddress: GUID: b89bda232da5a5c448bf71625be16f5a - Path: Assets/Scenes/ForestSurvival.unity - Importer: PreviewImporter
+Importing 'GUID: b89bda232da5a5c448bf71625be16f5a - Path: Assets/Scenes/ForestSurvival.unity - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b89bda232da5a5c448bf71625be16f5a' -> (Import Result ID: 'e5cbf07e9d488168fb07c976ed904cfe') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c3bbffd2facc2bcf8b3d72f83a4e52c3 DependenciesID=33fb48b5dd26321719fedbf8ce7cebbf StaticDependenciesID=39a7d5858cc96b8dc8a6954626166df2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 6.79 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (3.0 MB). Loaded Objects now: 8746.
+Memory consumption went from 378.8 MB to 375.8 MB.
+Total: 23.793700 ms (FindLiveObjects: 1.511800 ms CreateObjectMapping: 0.496900 ms MarkObjects: 19.996600 ms  DeleteObjects: 1.271400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+Editor requested this worker to shutdown with reason: Editor is closing down
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0
